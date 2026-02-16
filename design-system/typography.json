@@ -1,0 +1,24 @@
+{
+  "fontSizes": {
+    "xs": "0.6875em",
+    "sm": "0.8125em",
+    "base": "0.9375em",
+    "md": "1.125em",
+    "lg": "1.375em",
+    "xl": "1.75em",
+    "2xl": "2.25em",
+    "3xl": "3.0em"
+  },
+  "fontWeights": {
+    "light": 300,
+    "normal": 400,
+    "medium": 500,
+    "semibold": 600,
+    "bold": 700
+  },
+  "lineHeights": {
+    "tight": "1.25",
+    "normal": "1.5",
+    "relaxed": "1.75"
+  }
+}
